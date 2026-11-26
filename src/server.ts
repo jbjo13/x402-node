@@ -31,7 +31,7 @@ app.use(
     PAY_TO,
     {
       "GET /api/status": {
-        price: "$0.001",
+        price: "0.001",
         network: "base",
         config: {
           description: "Base x402 node status and latest block info",
